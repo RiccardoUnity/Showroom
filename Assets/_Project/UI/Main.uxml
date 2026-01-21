@@ -1,0 +1,59 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Project/UI/CSS.uss?fileID=7433441132597879392&amp;guid=c7bac1c189d92d94eb1ff2710850a17c&amp;type=3#CSS"/>
+    <ui:VisualElement name="VisualElement" style="flex-grow: 0; flex-direction: column; width: 20%; background-color: rgba(0, 0, 0, 0.2); padding-left: 1%; padding-top: 1%; padding-right: 1%; padding-bottom: 1%; border-bottom-right-radius: 20px;">
+        <ui:VisualElement name="Camere">
+            <ui:Label text="Cambia visuale" class="Text"/>
+            <ui:VisualElement style="flex-direction: row; justify-content: space-around;">
+                <ui:Button text="&lt;" name="PreviewCam" class="Button"/>
+                <ui:Button text="&gt;" name="NextCam" class="Button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="Material">
+            <ui:Label text="Cambia material" class="Text"/>
+            <ui:VisualElement style="flex-direction: row;">
+                <ui:Button text="&lt;" name="PreviewMaterial" class="Button"/>
+                <ui:Button text="&gt;" name="NextMaterial" class="Button"/>
+            </ui:VisualElement>
+            <Bindings>
+                <ui:DataBinding property="style.display" data-source-path="displayMaterial" data-source="project://database/Assets/_Project/Scripts/ScriptableObjects/UIToolkit_Data.asset?fileID=11400000&amp;guid=dac544f17952d8944abad0e097054502&amp;type=2#UIToolkit_Data" data-source-type="UnityEngine.UIElements.DisplayStyle, UnityEngine.UIElementsModule" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:VisualElement>
+        <ui:VisualElement name="Mesh">
+            <ui:Label text="Cambia tipo porta" class="Text"/>
+            <ui:VisualElement style="flex-direction: row;">
+                <ui:Button text="&lt;" name="PreviewMesh" class="Button"/>
+                <ui:Button text="&gt;" name="NextMesh" class="Button"/>
+            </ui:VisualElement>
+            <Bindings>
+                <ui:DataBinding property="style.display" data-source-path="displayMesh" data-source="project://database/Assets/_Project/Scripts/ScriptableObjects/UIToolkit_Data.asset?fileID=11400000&amp;guid=dac544f17952d8944abad0e097054502&amp;type=2#UIToolkit_Data" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:VisualElement>
+        <ui:VisualElement name="Handler">
+            <ui:Label text="Cambia maniglia" name="" class="Text"/>
+            <ui:VisualElement style="flex-direction: row;">
+                <ui:Button text="&lt;" name="PreviewHandler" class="Button"/>
+                <ui:Button text="&gt;" name="NextHandler" class="Button"/>
+            </ui:VisualElement>
+            <Bindings>
+                <ui:DataBinding property="style.display" data-source-path="displayHandler" data-source="project://database/Assets/_Project/Scripts/ScriptableObjects/UIToolkit_Data.asset?fileID=11400000&amp;guid=dac544f17952d8944abad0e097054502&amp;type=2#UIToolkit_Data" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:VisualElement>
+        <ui:VisualElement name="HandlerMaterial">
+            <ui:Label text="Cambia material maniglia" name="" class="Text"/>
+            <ui:VisualElement style="flex-direction: row;">
+                <ui:Button text="&lt;" name="PreviewHandlerMaterial" class="Button"/>
+                <ui:Button text="&gt;" name="NextHandlerMaterial" class="Button"/>
+            </ui:VisualElement>
+            <Bindings>
+                <ui:DataBinding property="style.display" data-source-path="displayHandlerMaterial" data-source="project://database/Assets/_Project/Scripts/ScriptableObjects/UIToolkit_Data.asset?fileID=11400000&amp;guid=dac544f17952d8944abad0e097054502&amp;type=2#UIToolkit_Data" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:VisualElement>
+        <ui:VisualElement name="Opzioni">
+            <ui:Label text="Opzioni" class="Text"/>
+            <ui:Button text="Apri / Chiudi" name="ApriChiudi" class="Button"/>
+            <Bindings>
+                <ui:DataBinding property="style.display" data-source-path="displayOption" data-source="project://database/Assets/_Project/Scripts/ScriptableObjects/UIToolkit_Data.asset?fileID=11400000&amp;guid=dac544f17952d8944abad0e097054502&amp;type=2#UIToolkit_Data" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

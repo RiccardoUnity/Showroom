@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa15bea9b9df1d149b6710680d748861, type: 3}
+  m_Name: Handler
+  m_EditorClassIdentifier: Assembly-CSharp::Data
+  meshes:
+  - {fileID: -7903424044178716421, guid: da5d55b51bc6a1f4090c289c13269e3f, type: 3}
+  - {fileID: -2986964306085595123, guid: da5d55b51bc6a1f4090c289c13269e3f, type: 3}
+  - {fileID: -1920995762686405069, guid: da5d55b51bc6a1f4090c289c13269e3f, type: 3}
+  - {fileID: 9057441619837617286, guid: da5d55b51bc6a1f4090c289c13269e3f, type: 3}
+  - {fileID: 6192086637687484443, guid: da5d55b51bc6a1f4090c289c13269e3f, type: 3}
+  - {fileID: -3404048274976018011, guid: e404d4dcaa3c6ec429dab432388aca8e, type: 3}
